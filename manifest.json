@@ -1,0 +1,13 @@
+{
+  "name": "C5 Home Screen",
+  "version": "0.1.0",
+  "new_install_prompt_erase": true,
+  "builds": [
+    {
+      "chipFamily": "ESP32-C5",
+      "parts": [
+        { "path": "c5-home-merged.bin", "offset": 0 }
+      ]
+    }
+  ]
+}
